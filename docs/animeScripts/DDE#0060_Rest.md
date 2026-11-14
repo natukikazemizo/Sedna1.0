@@ -233,6 +233,34 @@ DDE#0060 Rest
 これらは適度に興味を引きつけながらも、眠気を妨げにくい話題です。
 
 
+## 動画内容方針
+**睡眠テクニックを教える動画よりも、**
+
+**「あなたは十分頑張っている」**
+
+という安心感を届ける動画のほうが深く刺さる可能性があります。
+
+つまり、
+
+### 「眠れるようにする動画」
+
+ではなく、
+
+### 「眠れない自分を責めなくてよい動画」
+
+です。
+
+双極性障害の方や慢性疾患を抱える方にとっては、こちらのほうが大きな支えになることがあります。
+
+## 構図参考画像
+https://ja.wikipedia.org/wiki/%E6%9C%88%E3%82%92%E7%9C%BA%E3%82%81%E3%82%8B%E4%BA%8C%E4%BA%BA%E3%81%AE%E7%94%B7#/media/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB:Caspar_David_Friedrich_-_Zwei_M%C3%A4nner_in_Betrachtung_des_Mondes.jpg
+
+https://ja.wikipedia.org/wiki/%E6%99%A9%E9%90%98_(%E7%B5%B5%E7%94%BB)
+
+https://ja.wikipedia.org/wiki/%E6%98%9F%E6%9C%88%E5%A4%9C
+
+https://en.wikipedia.org/wiki/The_Runaway_(painting)
+
 # 小道具
 # スタッフロール	
 * 統合型3DCGソフトウェア  
@@ -295,3 +323,9 @@ https://www.hurtrecord.com/
   * Polacode  
 	Version:0.3.4  
 	Publisher:P & P  
+
+  * Google翻訳
+
+* シナリオ検討支援
+  Microsoft Copilot
+  https://copilot.microsoft.com/
